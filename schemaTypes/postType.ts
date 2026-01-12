@@ -1,6 +1,6 @@
 import { defineField, defineType } from 'sanity'
 
-export const postType = defineType({
+const postType = defineType({
   name: 'post',
   title: 'Post',
   type: 'document',
@@ -77,3 +77,4 @@ export const postType = defineType({
     }),
   ],
 })
+export default postType
